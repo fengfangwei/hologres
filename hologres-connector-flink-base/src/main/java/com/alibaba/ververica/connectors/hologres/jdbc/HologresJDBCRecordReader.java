@@ -68,8 +68,9 @@ public class HologresJDBCRecordReader implements RowDataReader<Record> {
 
     @Override
     public StringData readString(Record record, int index) {
+        
         return StringData.fromString(
-                record.getObject(flinkColumnToHologresColumn.get(index)).toString());
+                (String) record.getObject(flinkColumnToHologresColumn.get(index)));
     }
 
     @Override
