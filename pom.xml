@@ -53,6 +53,7 @@
         <module>hologres-connector-hive-2.x</module>
         <module>hologres-connector-hive-3.x</module>
         <module>hologres-connector-kafka</module>
+        <module>holo-ray-k8s</module>
     </modules>
 
     <dependencyManagement>
